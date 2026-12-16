@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-231415-EC1D-ExactWorstCaseCrossingEdgeColorsByInclusionExclusion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "34eca7cad5aadce3d5e41343ece80abd7ef39383146c366db407ff896e8361b9",
+      "source": {
+        "revision": "5b6b942fe93d59a79ce8351fba162dc9f9ed0e54",
+        "path": "README.md",
+        "sha256": "98201bed844b360c5fae3f10d43418f59395e2ff78591dc381ae948e98a039ab",
+        "authors": [
+          "Ferran Hurtado"
+        ],
+        "locator": "Problem 75, Statement, minimum sufficient number of colors",
+        "prior_credit": "TOPP credits the question to Ferran Hurtado. The integer-grid formula uses Basu and Roy's explicit radius bound for a polynomial zero set."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n$, prove that $F(n)$ colors suffice for every general-position set of $n$ points and every sufficient palette has at least $F(n)$ colors.",
+          "title": "Exact color counts for complete geometric graphs",
+          "value": "The formula gives an exact value at every order by bounded integer arithmetic."
+        },
+        "zh": {
+          "statement": "证明对每个 $n$，任意一般位置的 $n$ 点集都可用 $F(n)$ 种颜色给边着色，使相交边异色，并且任何充分的调色板至少有 $F(n)$ 种颜色。",
+          "title": "完全几何图的确切颜色数",
+          "value": "用有界的整数运算给出每个阶数的确切值。"
+        }
+      }
+    }
+  }
 }
