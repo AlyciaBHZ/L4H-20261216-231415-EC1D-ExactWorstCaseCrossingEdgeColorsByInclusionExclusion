@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零阶和一阶无边，外层为空和。二阶只需一色，格点中存在不同两点。",
+      "clause": "points",
+      "conclusion": "在三阶及以上，行列式带单位余量和严格的取整误差界共同保存所有定向。",
+      "definitions": "标号单射并要求不同标号的三点行列式非零，格点检测保存这两个约束。",
+      "dependencies": "Basu 与 Roy 第三页定理二给四次松弛多项式的半径界，最小性用调色板单调性。",
+      "hypotheses": "所有不同点的三点行列式非零，符号在旋转无关的正向缩放和带余量取整后保存。",
+      "nonvacuity": "每个自然数阶数可在抛物线上选点，逐边异色使全部实绘图可着色。",
+      "quantifiers": "对每个自然数阶数的任意实平面标号点列要求一般位置。",
+      "scope_and_credit": "原问题由固定条目归于 Ferran Hurtado，显式有限网格利用所引论文半径界。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶和一阶无边，外层为空和。二阶只需一色，格点中存在不同两点。",
+      "clause": "edges",
+      "conclusion": "一条边一种颜色给出有限普适上界，零边时唯一空函数可用。",
+      "definitions": "Edge75 将严格递增标号对用作无序边的唯一代表，颜色函数遍历全部边。",
+      "dependencies": "Basu 与 Roy 第三页定理二给四次松弛多项式的半径界，最小性用调色板单调性。",
+      "hypotheses": "所有不同点的三点行列式非零，符号在旋转无关的正向缩放和带余量取整后保存。",
+      "nonvacuity": "每个自然数阶数可在抛物线上选点，逐边异色使全部实绘图可着色。",
+      "quantifiers": "对每个标号中的两个不同点，按标号顺序建立一条边。",
+      "scope_and_credit": "原问题由固定条目归于 Ferran Hurtado，显式有限网格利用所引论文半径界。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶和一阶无边，外层为空和。二阶只需一色，格点中存在不同两点。",
+      "clause": "cross",
+      "conclusion": "逐边对的零一乘积为一恰在每条冲突边对异色时，保持原结论。",
+      "definitions": "开线段交叉在一般位置下等价于四端点互异以及两对整数行列式均异号。",
+      "dependencies": "Basu 与 Roy 第三页定理二给四次松弛多项式的半径界，最小性用调色板单调性。",
+      "hypotheses": "所有不同点的三点行列式非零，符号在旋转无关的正向缩放和带余量取整后保存。",
+      "nonvacuity": "每个自然数阶数可在抛物线上选点，逐边异色使全部实绘图可着色。",
+      "quantifiers": "任取两个不同的边，交叉则颜色必须不同。",
+      "scope_and_credit": "原问题由固定条目归于 Ferran Hurtado，显式有限网格利用所引论文半径界。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶和一阶无边，外层为空和。二阶只需一色，格点中存在不同两点。",
+      "clause": "upper",
+      "conclusion": "如果失败色数形成初段，则初段长度给出一个可使用的调色板。",
+      "definitions": "每个有效格点绘图的颜色总数由有限调色板上的所有着色函数求和。",
+      "dependencies": "Basu 与 Roy 第三页定理二给四次松弛多项式的半径界，最小性用调色板单调性。",
+      "hypotheses": "所有不同点的三点行列式非零，符号在旋转无关的正向缩放和带余量取整后保存。",
+      "nonvacuity": "每个自然数阶数可在抛物线上选点，逐边异色使全部实绘图可着色。",
+      "quantifiers": "对每个阶数，取一个同时适用于全部实绘图的自然数色数。",
+      "scope_and_credit": "原问题由固定条目归于 Ferran Hurtado，显式有限网格利用所引论文半径界。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶和一阶无边，外层为空和。二阶只需一色，格点中存在不同两点。",
+      "clause": "lower",
+      "conclusion": "任意更小的调色板在失败初段中，故有限显式表达式也给出最小性。",
+      "definitions": "有限网格中的某个失败绘图使对应乘积为零，统计为一个失败色数。",
+      "dependencies": "Basu 与 Roy 第三页定理二给四次松弛多项式的半径界，最小性用调色板单调性。",
+      "hypotheses": "所有不同点的三点行列式非零，符号在旋转无关的正向缩放和带余量取整后保存。",
+      "nonvacuity": "每个自然数阶数可在抛物线上选点，逐边异色使全部实绘图可着色。",
+      "quantifiers": "对任意自然数色数，若它对全部实绘图足够则不小于计算数。",
+      "scope_and_credit": "原问题由固定条目归于 Ferran Hurtado，显式有限网格利用所引论文半径界。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "be4df5971d26b6dc5bf4e2c31145a07f9698141f931fe047d74e9f41ae2bf6de",
+  "repository": "lean4human/L4H-20261216-231415-EC1D-ExactWorstCaseCrossingEdgeColorsByInclusionExclusion",
+  "reviewer_operation": "site-review-k4fbS1cytbbqB-1O8UV0ApWMsqn5kyTklyha2iI1QnM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "独立读取固定条目第四至十行并核对全部五个子句。对实点的一般位置、无序边、开线段交叉、普适上界及最小性逐项对照源文字节、Lean 片段和手稿摘要。先用带单位余量的四次多项式把任一序型转到所给网格，然后在该网格上统计失败的有限调色板。两个语言的定义都已用 KaTeX 核对。",
+  "source_digest": "98201bed844b360c5fae3f10d43418f59395e2ff78591dc381ae948e98a039ab",
+  "target_id": "proposition"
+}
